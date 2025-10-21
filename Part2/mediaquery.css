@@ -1,0 +1,32 @@
+/* laptop screen */
+@media screen and (min-width: 1440px) {
+    #burger{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 6%;
+    }
+    body{
+        width: 1440px;
+        height: 985px;
+    }
+}
+
+/* phone screen */
+@media screen and (min-width: 375px) {
+    #burger{
+        margin-left: -9%;
+        display: flex;
+        flex-shrink: 0;
+    }
+    body{
+        width: 376px;
+        height: 605px;
+    }
+    #title{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
